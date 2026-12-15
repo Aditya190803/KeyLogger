@@ -1,5 +1,8 @@
 # Keylogger Project
 
+> [!NOTE]
+> **This project is archived.** It got a final update in December 2026 and is no longer maintained. The code stays here, read-only, for reference.
+
 ## Overview
 
 This project implements a simple keylogger using Python and the `pynput` library. The keylogger captures keystrokes and logs them to a text file. This tool is meant for educational purposes and should be used responsibly.
